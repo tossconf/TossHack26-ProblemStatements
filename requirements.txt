@@ -1,0 +1,9 @@
+tokenizers>=0.15.0,<1.0
+transformers
+tiktoken
+pyarrow
+huggingface_hub
+pandas
+matplotlib
+numpy
+pytest

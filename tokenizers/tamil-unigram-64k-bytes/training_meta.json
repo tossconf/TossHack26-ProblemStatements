@@ -1,0 +1,12 @@
+{
+  "corpus_path": "/kaggle/working/train_sample_200mb.txt",
+  "algorithm": "unigram",
+  "vocab_size": 64000,
+  "shrinking_factor": 0.75,
+  "n_sub_iterations": 2,
+  "max_piece_length": 16,
+  "byte_fallback": true,
+  "derived_from": "tamil-unigram-64k",
+  "conversion": "add byte tokens and ByteFallback decoder; no retraining",
+  "conversion_applied_by_script": false
+}
