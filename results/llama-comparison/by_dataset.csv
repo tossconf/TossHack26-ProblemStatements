@@ -1,0 +1,6 @@
+dataset,tokenizer,tokens_per_word,tokens_per_sentence,tokens_per_character,lossless_pct,status
+local-fineweb-2000,tamil-unigram-64k-bytes,1.4795729623225702,15.427882599580713,0.167562262913663,100.0,measured without added special tokens
+local-fineweb-2000,tamil-bpe-64k,1.4291688447464714,15.071278825995806,0.16185397530886686,100.0,measured without added special tokens
+local-fineweb-2000,cl100k_base,11.781575455386223,122.83941299790357,1.334268396533587,100.0,measured using ordinary encoding
+local-fineweb-2000,o200k_base,3.0654630262575897,32.33773584905661,0.3471649824903344,100.0,measured using ordinary encoding
+local-fineweb-2000,NousResearch/Meta-Llama-3-8B (community copy),11.779967027222646,122.82264150943396,1.334086241364706,100.0,measured without added special tokens

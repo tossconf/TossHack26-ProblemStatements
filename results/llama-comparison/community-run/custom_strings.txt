@@ -1,0 +1,98 @@
+
+வணக்கம், நீங்கள் எப்படி இருக்கிறீர்கள்?
+  tamil-bpe-16k: 6 tokens; lossless=True
+  tamil-bpe-32k: 6 tokens; lossless=True
+  tamil-bpe-64k: 6 tokens; lossless=True
+  tamil-unigram-16k: 6 tokens; lossless=True
+  tamil-unigram-16k-bytes: 6 tokens; lossless=True
+  tamil-unigram-32k: 6 tokens; lossless=True
+  tamil-unigram-32k-bytes: 6 tokens; lossless=True
+  tamil-unigram-64k: 6 tokens; lossless=True
+  tamil-unigram-64k-bytes: 6 tokens; lossless=True
+  cl100k_base: 53 tokens; lossless=True
+  o200k_base: 11 tokens; lossless=True
+  llama-local: 53 tokens; lossless=True
+
+கோயம்புத்தூரில் உள்ள பள்ளிக்கூடங்களுக்கு இன்று விடுமுறை.
+  tamil-bpe-16k: 11 tokens; lossless=True
+  tamil-bpe-32k: 10 tokens; lossless=True
+  tamil-bpe-64k: 8 tokens; lossless=True
+  tamil-unigram-16k: 11 tokens; lossless=True
+  tamil-unigram-16k-bytes: 11 tokens; lossless=True
+  tamil-unigram-32k: 8 tokens; lossless=True
+  tamil-unigram-32k-bytes: 8 tokens; lossless=True
+  tamil-unigram-64k: 8 tokens; lossless=True
+  tamil-unigram-64k-bytes: 8 tokens; lossless=True
+  cl100k_base: 74 tokens; lossless=True
+  o200k_base: 18 tokens; lossless=True
+  llama-local: 74 tokens; lossless=True
+
+விஞ்ஞானிகள் செயற்கை நுண்ணறிவை ஆராய்கிறார்கள்.
+  tamil-bpe-16k: 11 tokens; lossless=True
+  tamil-bpe-32k: 10 tokens; lossless=True
+  tamil-bpe-64k: 7 tokens; lossless=True
+  tamil-unigram-16k: 8 tokens; lossless=True
+  tamil-unigram-16k-bytes: 8 tokens; lossless=True
+  tamil-unigram-32k: 7 tokens; lossless=True
+  tamil-unigram-32k-bytes: 7 tokens; lossless=True
+  tamil-unigram-64k: 6 tokens; lossless=True
+  tamil-unigram-64k-bytes: 6 tokens; lossless=True
+  cl100k_base: 62 tokens; lossless=True
+  o200k_base: 21 tokens; lossless=True
+  llama-local: 62 tokens; lossless=True
+
+நாளை 10:30 மணிக்கு AI meeting இருக்கு 😀
+  tamil-bpe-16k: 16 tokens; lossless=True
+  tamil-bpe-32k: 13 tokens; lossless=True
+  tamil-bpe-64k: 10 tokens; lossless=True
+  tamil-unigram-16k: 12 tokens; lossless=True
+  tamil-unigram-16k-bytes: 12 tokens; lossless=True
+  tamil-unigram-32k: 12 tokens; lossless=True
+  tamil-unigram-32k-bytes: 12 tokens; lossless=True
+  tamil-unigram-64k: 11 tokens; lossless=True
+  tamil-unigram-64k-bytes: 11 tokens; lossless=True
+  cl100k_base: 34 tokens; lossless=True
+  o200k_base: 14 tokens; lossless=True
+  llama-local: 34 tokens; lossless=True
+
+ஸ்ரீ ஔவையார் ௧௨௩ ₹500 ஃபேஸ்புக்
+  tamil-bpe-16k: 17 tokens; lossless=True
+  tamil-bpe-32k: 14 tokens; lossless=True
+  tamil-bpe-64k: 12 tokens; lossless=True
+  tamil-unigram-16k: 13 tokens; lossless=True
+  tamil-unigram-16k-bytes: 13 tokens; lossless=True
+  tamil-unigram-32k: 11 tokens; lossless=True
+  tamil-unigram-32k-bytes: 11 tokens; lossless=True
+  tamil-unigram-64k: 10 tokens; lossless=True
+  tamil-unigram-64k-bytes: 10 tokens; lossless=True
+  cl100k_base: 42 tokens; lossless=True
+  o200k_base: 23 tokens; lossless=True
+  llama-local: 42 tokens; lossless=True
+
+semma movie da, vera level 🔥
+  tamil-bpe-16k: 18 tokens; lossless=True
+  tamil-bpe-32k: 16 tokens; lossless=True
+  tamil-bpe-64k: 13 tokens; lossless=True
+  tamil-unigram-16k: 15 tokens; lossless=True
+  tamil-unigram-16k-bytes: 15 tokens; lossless=True
+  tamil-unigram-32k: 15 tokens; lossless=True
+  tamil-unigram-32k-bytes: 15 tokens; lossless=True
+  tamil-unigram-64k: 13 tokens; lossless=True
+  tamil-unigram-64k-bytes: 13 tokens; lossless=True
+  cl100k_base: 9 tokens; lossless=True
+  o200k_base: 9 tokens; lossless=True
+  llama-local: 9 tokens; lossless=True
+
+https://example.com/page?id=42 test@example.com
+  tamil-bpe-16k: 18 tokens; lossless=True
+  tamil-bpe-32k: 17 tokens; lossless=True
+  tamil-bpe-64k: 16 tokens; lossless=True
+  tamil-unigram-16k: 19 tokens; lossless=True
+  tamil-unigram-16k-bytes: 19 tokens; lossless=True
+  tamil-unigram-32k: 19 tokens; lossless=True
+  tamil-unigram-32k-bytes: 19 tokens; lossless=True
+  tamil-unigram-64k: 13 tokens; lossless=True
+  tamil-unigram-64k-bytes: 13 tokens; lossless=True
+  cl100k_base: 11 tokens; lossless=True
+  o200k_base: 11 tokens; lossless=True
+  llama-local: 11 tokens; lossless=True

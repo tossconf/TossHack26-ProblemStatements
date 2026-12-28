@@ -1,0 +1,8 @@
+{
+  "scale": 1.0,
+  "corpus_stats_mb": {
+    "reused_corpus": true
+  },
+  "vocab_size": 64000,
+  "min_frequency": 10
+}
