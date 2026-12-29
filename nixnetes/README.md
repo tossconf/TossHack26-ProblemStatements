@@ -35,6 +35,26 @@ curl http://127.0.0.1:18080/   # -> Hello from Nixnetes!
 
 ---
 
+## CLI Reference
+
+All commands accept `--name <cluster>` (default: `default`) and `--state-dir <abs-path>`.
+
+- **`doctor`**: Check host prerequisites (Nix store artifacts, cgroup v2 delegation, user namespaces, subordinate IDs) without changing system settings.
+- **`up`**: Start the rootless cluster and Hello World demo.
+  - Ports & resources: `--api-port 16443`, `--demo-port 18080`, `--memory 2048` (MiB), `--cores 2`, `--swap-memory 0`
+  - PID budgets: `--tasks-max 2048`, `--pod-max-pids 128`, `--max-pods 10`
+  - Timing & modes: `--timeout 300s`, `--timing` (emit milestone JSON on stderr), `--experimental-persistent` (enable static `nixnetes-postgres` PV + `writer.lock`), `--experimental-learner` (restricted learner credentials), `--experimental-low-memory` (1024-2047 MiB benchmarks only)
+- **`status`**: Report cluster and demo readiness (`--quick` checks unit identity only).
+- **`kubectl -- <args>`**: Run pinned `kubectl` (`1.36.3`) against the cluster.
+  - Wrapper options (before `--`): `--request-timeout 30s`, `--operation-timeout 180s`, `--trusted-admin`
+- **`kubeconfig`**: Print the private `kubeconfig.json` path (not its contents; accepts `--trusted-admin`).
+- **`import <archive>`**: Import an OCI/Docker image tarball (`.tar`, `.tar.gz`, `.tar.zst`) into the running cluster's `containerd`.
+- **`down`**: Stop the cluster user unit while retaining data and PVs.
+  - Options: `--timeout 60s`, `--force` (kill owned unit), `--purge` (delete all cluster-managed data)
+- **`help`**: Print CLI usage summary.
+
+---
+
 ## Tested Benchmarks & Stress Results (`v0.1.0`)
 
 Measured on an isolated non-root Linux lab (`x86_64`, Ubuntu 26.04.1 LTS, 24 threads, 19 GiB available RAM, NVMe ext4, systemd cgroup v2):
