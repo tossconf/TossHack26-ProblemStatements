@@ -91,3 +91,6 @@ Measured on an isolated non-root Linux lab (`x86_64`, Ubuntu 26.04.1 LTS, 24 thr
 - [CHANGELOG.md](CHANGELOG.md): release notes for `v0.1.0`
 - [docs/THREAT_MODEL.md](docs/THREAT_MODEL.md): isolation model and security boundaries
 - [CONTRIBUTING.md](CONTRIBUTING.md) · [SECURITY.md](SECURITY.md) · [RELEASING.md](RELEASING.md) · [LICENSE](LICENSE) (Apache-2.0)
+
+## Acknowledgments
+- Built under the **GoDisai** and **Kaniyam Foundation** open source internship in response to [TossHack26 Problem Statement #24](https://github.com/tossconf/TossHack26-ProblemStatements/issues/24).
