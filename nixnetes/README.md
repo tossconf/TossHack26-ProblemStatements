@@ -1,6 +1,6 @@
 # Nixnetes
 
-**Version-pinned, rootless, reproducible local Kubernetes in two commands — no VM or external Docker required.**
+**Version-pinned, rootless, reproducible local Kubernetes in two commands, with no VM or external Docker required.**
 
 ## Why Nixnetes
 - **Zero global install:** Runs K3s (`v1.35.10+k3s1` and `v1.36.6+k3s1`) and `kubectl` (`1.36.3`) from an immutable Nix flake.
@@ -22,16 +22,16 @@ curl http://127.0.0.1:18080/   # -> Hello from Nixnetes!
 ```
 
 ### Common Commands
-- `nix run .#v1-36 -- status` — check cluster and demo readiness
-- `nix run .#v1-36 -- kubectl -- get pods,sc -A` — run pinned `kubectl`
-- `nix run .#v1-36 -- import ./image.tar` — import an OCI/Docker image into the running cluster
-- `nix run .#v1-36 -- down` — stop cluster and keep state/PVs
-- `nix run .#v1-36 -- down --purge` — stop cluster and delete all cluster-managed data
+- `nix run .#v1-36 -- status`: check cluster and demo readiness
+- `nix run .#v1-36 -- kubectl -- get pods,sc -A`: run pinned `kubectl`
+- `nix run .#v1-36 -- import ./image.tar`: import an OCI/Docker image into the running cluster
+- `nix run .#v1-36 -- down`: stop cluster and keep state/PVs
+- `nix run .#v1-36 -- down --purge`: stop cluster and delete all cluster-managed data
 
 ### Flake Outputs
-- `.#v1-35` — K3s `v1.35.10+k3s1` (`default`)
-- `.#v1-36` — K3s `v1.36.6+k3s1`
-- `.#pg-image` — Nix-pinned `nixnetes-postgres:16` image with `nixnetes-pg-lock`
+- `.#v1-35`: K3s `v1.35.10+k3s1` (`default`)
+- `.#v1-36`: K3s `v1.36.6+k3s1`
+- `.#pg-image`: Nix-pinned `nixnetes-postgres:16` image with `nixnetes-pg-lock`
 
 ---
 
@@ -61,13 +61,13 @@ Measured on an isolated non-root Linux lab (`x86_64`, Ubuntu 26.04.1 LTS, 24 thr
 
 ## Known Limitations
 - Single-node rootless cluster; `NetworkPolicy`, `traefik`, `servicelb`, `metrics-server`, and `helm-controller` are disabled.
-- Intended for trusted local development and learning workloads — not a multi-tenant hostile-workload security boundary or production HA distribution.
+- Intended for trusted local development and learning workloads, not a multi-tenant hostile-workload security boundary or production HA distribution.
 - `nixnetes-pg-lock` fences cooperating PostgreSQL writers at the kernel `flock(2)` level; Kubernetes `ValidatingAdmissionPolicy` Pod-shape enforcement is not yet wired.
 
 ---
 
 ## Documentation
-- [BENCHMARKS.md](BENCHMARKS.md) — full benchmark protocol and raw observed results
-- [CHANGELOG.md](CHANGELOG.md) — release notes for `v0.1.0`
-- [docs/THREAT_MODEL.md](docs/THREAT_MODEL.md) — isolation model and security boundaries
+- [BENCHMARKS.md](BENCHMARKS.md): full benchmark protocol and raw observed results
+- [CHANGELOG.md](CHANGELOG.md): release notes for `v0.1.0`
+- [docs/THREAT_MODEL.md](docs/THREAT_MODEL.md): isolation model and security boundaries
 - [CONTRIBUTING.md](CONTRIBUTING.md) · [SECURITY.md](SECURITY.md) · [RELEASING.md](RELEASING.md) · [LICENSE](LICENSE) (Apache-2.0)
