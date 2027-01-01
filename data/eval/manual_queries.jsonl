@@ -1,0 +1,4 @@
+{"query": "அறம் செய விரும்பு", "expected_ids": ["aathichoodi_0001"], "language": "ta"}
+{"query": "desire to do good deeds", "expected_ids": ["aathichoodi_0001"], "language": "en"}
+{"query": "control your anger", "expected_ids": ["aathichoodi_0002"], "language": "en"}
+{"query": "சினத்தை அடக்குவது எப்படி", "expected_ids": ["aathichoodi_0002"], "language": "ta"}
