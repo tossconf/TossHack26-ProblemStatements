@@ -1,0 +1,4 @@
+{"query": "அறம் செய விரும்பு", "positive_id": "aathichoodi_0001", "positive": "அறம் செய விரும்பு", "negative_id": "aathichoodi_0003", "hard_negative": "இயல்வது கரவேல்"}
+{"query": "desire to do good deeds", "positive_id": "aathichoodi_0001", "positive": "அறம் செய விரும்பு", "negative_id": "aathichoodi_0003", "hard_negative": "இயல்வது கரவேல்"}
+{"query": "control your anger", "positive_id": "aathichoodi_0002", "positive": "ஆறுவது சினம்", "negative_id": "aathichoodi_0001", "hard_negative": "அறம் செய விரும்பு"}
+{"query": "சினத்தை அடக்குவது எப்படி", "positive_id": "aathichoodi_0002", "positive": "ஆறுவது சினம்", "negative_id": "aathichoodi_0001", "hard_negative": "அறம் செய விரும்பு"}
